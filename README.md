@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # EcoCitizen - Ekologik Muammolarni Kuzatish Platformasi
 
 EcoCitizen - bu ekologik muammolarni kuzatish, tahlil qilish va ularga qarshi choralar ko'rish uchun yaratilgan platforma. Foydalanuvchilar muammolar haqida xabar berishlari, AI yordamida tahlil qilishlari va tavsiyalar olishlari mumkin.
@@ -70,3 +71,7 @@ Pull requestlar qabul qilinadi. Loyihani yaxshilash bo'yicha takliflaringizni yu
 ## Litsenziya
 
 MIT
+=======
+# ecocitizen
+ecocitizen / ekofuqoro
+>>>>>>> 706555d82f98f437f4ceb5ed307fda5178335d4a
